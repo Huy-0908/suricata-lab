@@ -1,0 +1,1 @@
+alert icmp any any -> $HOME_NET any (msg:"LOCAL ICMP ping to lab"; itype:8; sid:1000000; rev:1;)
