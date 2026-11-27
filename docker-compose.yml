@@ -1,0 +1,36 @@
+name: suricata-lab
+
+services:
+  dvwa:
+    image: vulnerables/web-dvwa
+    container_name: dvwa
+    restart: unless-stopped
+    ports:
+      - "192.168.60.10:80:80"
+    networks:
+      lab_net:
+        ipv4_address: 172.30.0.10
+
+  ssh-server:
+    image: lscr.io/linuxserver/openssh-server:latest
+    container_name: ssh-server
+    restart: unless-stopped
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Asia/Ho_Chi_Minh
+      - PASSWORD_ACCESS=true
+      - USER_NAME=admin
+      - USER_PASSWORD=password123   # mật khẩu yếu có chủ đích, chỉ dùng trong lab
+    ports:
+      - "192.168.60.10:2222:2222"
+    networks:
+      lab_net:
+        ipv4_address: 172.30.0.20
+
+networks:
+  lab_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24
