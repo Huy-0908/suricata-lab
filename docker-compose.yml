@@ -41,7 +41,19 @@ services:
       - ./suricata/etc:/etc/suricata
       - ./suricata/lib:/var/lib/suricata
       - ./logs:/var/log/suricata
+      - /etc/localtime:/etc/localtime:ro
     command: -i ens34
+
+  evebox:
+    image: jasonish/evebox:latest
+    container_name: evebox
+    restart: unless-stopped
+    ports:
+      - "192.168.60.10:5636:5636"
+    volumes:
+      - ./logs:/var/log/suricata:ro
+      - evebox-data:/var/lib/evebox
+    command: evebox server --host 0.0.0.0 --no-tls --no-auth --sqlite -D /var/lib/evebox /var/log/suricata/eve.json
 
 networks:
   lab_net:
@@ -49,3 +61,6 @@ networks:
     ipam:
       config:
         - subnet: 172.30.0.0/24
+
+volumes:
+  evebox-data:
