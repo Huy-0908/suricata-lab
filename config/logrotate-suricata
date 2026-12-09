@@ -1,0 +1,10 @@
+/home/huy/suricata-lab/logs/*.log /home/huy/suricata-lab/logs/*.json {
+    su huy huy
+    daily
+    rotate 100
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+}

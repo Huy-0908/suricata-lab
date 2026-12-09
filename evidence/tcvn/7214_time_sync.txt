@@ -1,0 +1,7 @@
+               Local time: Wed 2026-12-09 15:36:51 +07
+           Universal time: Wed 2026-12-09 08:36:51 UTC
+                 RTC time: Wed 2026-12-09 08:36:52
+                Time zone: Asia/Ho_Chi_Minh (+07, +0700)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no

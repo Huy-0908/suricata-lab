@@ -1,0 +1,25 @@
+Creating new state
+  Now: 2026-12-09 15:37
+  Last rotated at 2026-12-09 15:00
+  log does not need rotating (log has already been rotated)
+considering log /home/huy/suricata-lab/logs/suricata.log
+Creating new state
+  Now: 2026-12-09 15:37
+  Last rotated at 2026-12-09 15:00
+  log does not need rotating (log has already been rotated)
+considering log /home/huy/suricata-lab/logs/eve.json
+Creating new state
+  Now: 2026-12-09 15:37
+  Last rotated at 2026-12-09 15:00
+  log does not need rotating (log has already been rotated)
+switching euid from 1000 to 0 and egid from 1000 to 0 (pid 4262)
+/home/huy/suricata-lab/logs/*.log /home/huy/suricata-lab/logs/*.json {
+    su huy huy
+    daily
+    rotate 100
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+}

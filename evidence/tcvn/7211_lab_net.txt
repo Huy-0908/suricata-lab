@@ -1,0 +1,54 @@
+[
+    {
+        "Name": "suricata-lab_lab_net",
+        "Id": "3660ff222121b9de9a8f76ce72bd47c1fa4fb65fd04c6826bd29cf06e2bba722",
+        "Created": "2026-11-27T19:45:40.831943427Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.30.0.0/24",
+                    "Gateway": "172.30.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {},
+        "Labels": {
+            "com.docker.compose.config-hash": "a6a38938ae46ffa76ebab05e4db8f1b918724a73912c787b9a59ee6e3d00734f",
+            "com.docker.compose.network": "lab_net",
+            "com.docker.compose.project": "suricata-lab",
+            "com.docker.compose.version": "5.8.1"
+        },
+        "Containers": {
+            "e4fd2babe45f03cfbd683e2292a1a738e149c84ed93e4da65ba3da987e6b738e": {
+                "Name": "dvwa",
+                "EndpointID": "ed8336eeaa5d3472c3007cbddb9a69bb5d0f60b935dfabe0e79af82c548574c0",
+                "MacAddress": "56:bc:a0:b0:48:f2",
+                "IPv4Address": "172.30.0.10/24",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.30.0.0/24": {
+                        "IPsInUse": 4,
+                        "DynamicIPsAvailable": 252
+                    }
+                }
+            }
+        }
+    }
+]

@@ -1,0 +1,4 @@
+Chain DOCKER-USER (1 references)
+ pkts bytes target     prot opt in     out     source               destination         
+  155 14908 NFQUEUE    0    --  *      *       0.0.0.0/0            172.30.0.0/24        NFQUEUE num 0 bypass
+  115 22140 NFQUEUE    0    --  *      *       172.30.0.0/24        0.0.0.0/0            NFQUEUE num 0 bypass

@@ -1,0 +1,4 @@
+NAMES      PORTS
+suricata   
+evebox     192.168.60.10:5636->5636/tcp
+dvwa       192.168.60.10:80->80/tcp

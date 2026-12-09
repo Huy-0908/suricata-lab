@@ -1,0 +1,4 @@
+{"timestamp":"2026-12-09T14:26:06.216194+0700","src_ip":"192.168.60.20","src_port":null,"dest_ip":"192.168.60.10","dest_port":null,"proto":"ICMP","action":"allowed","sig":"GPL ICMP PING *NIX"}
+{"timestamp":"2026-12-09T14:28:14.799615+0700","src_ip":"192.168.60.20","src_port":50207,"dest_ip":"192.168.60.10","dest_port":68,"proto":"TCP","action":"blocked","sig":"LOCAL KB1 block scanner for 120s"}
+{"timestamp":"2026-12-09T14:35:48.814178+0700","src_ip":"192.168.60.20","src_port":47059,"dest_ip":"192.168.60.10","dest_port":19,"proto":"TCP","state":"closed"}
+{"timestamp":"2026-12-09T14:35:49.812066+0700","src_ip":"192.168.60.20","src_port":47059,"dest_ip":"192.168.60.10","dest_port":29,"proto":"TCP","state":"closed"}

@@ -1,0 +1,6 @@
+i: nfq: (RX-NFQ#0) Verdict: Accepted 10229, Dropped 1166, Replaced 0
+i: nfq: (RX-NFQ#0) Treated: Pkts 229, Bytes 10232, Errors 0
+i: nfq: (RX-NFQ#0) Verdict: Accepted 6, Dropped 223, Replaced 0
+{"timestamp":"2026-12-09T14:28:13.592652+0700","src_ip":"192.168.60.20","dest_ip":"192.168.60.10","sig":"LOCAL KB1 block scanner for 120s"}
+{"timestamp":"2026-12-09T14:28:14.193477+0700","src_ip":"192.168.60.20","dest_ip":"192.168.60.10","sig":"LOCAL KB1 block scanner for 120s"}
+{"timestamp":"2026-12-09T14:28:14.799615+0700","src_ip":"192.168.60.20","dest_ip":"192.168.60.10","sig":"LOCAL KB1 block scanner for 120s"}

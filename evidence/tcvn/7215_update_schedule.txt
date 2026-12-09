@@ -1,0 +1,6 @@
+0 3 * * * /home/huy/suricata-lab/scripts/update_rules.sh
+=== Wed Dec  9 03:38:13 PM +07 2026 ===
+9/12/2026 -- 15:38:53 - <Info> -- Loaded 69710 rules.
+9/12/2026 -- 15:39:26 - <Info> -- Writing rules to /var/lib/suricata/rules/suricata.rules: total: 69710; enabled: 53729; added: 128; removed 0; modified: 1300
+9/12/2026 -- 15:44:43 - <Info> -- Reload command returned: {"message":"done","return":"OK"}
+{"message":"done","return":"OK"}
