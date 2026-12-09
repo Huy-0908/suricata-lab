@@ -1,1 +1,2 @@
 alert icmp any any -> $HOME_NET any (msg:"LOCAL ICMP ping to lab"; itype:8; sid:1000000; rev:1;)
+# drop icmp 192.168.60.20 any -> $HOME_NET any (msg:"LOCAL IPS test - drop ping from Kali"; itype:8; sid:1000001; rev:1;)

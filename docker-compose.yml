@@ -11,23 +11,6 @@ services:
       lab_net:
         ipv4_address: 172.30.0.10
 
-  ssh-server:
-    image: lscr.io/linuxserver/openssh-server:latest
-    container_name: ssh-server
-    restart: unless-stopped
-    environment:
-      - PUID=1000
-      - PGID=1000
-      - TZ=Asia/Ho_Chi_Minh
-      - PASSWORD_ACCESS=true
-      - USER_NAME=admin
-      - USER_PASSWORD=password123   # mật khẩu yếu có chủ đích, chỉ dùng trong lab
-    ports:
-      - "192.168.60.10:2222:2222"
-    networks:
-      lab_net:
-        ipv4_address: 172.30.0.20
-
   suricata:
     image: jasonish/suricata:latest
     container_name: suricata
@@ -42,7 +25,7 @@ services:
       - ./suricata/lib:/var/lib/suricata
       - ./logs:/var/log/suricata
       - /etc/localtime:/etc/localtime:ro
-    command: -i ens34
+    command: -q 0
 
   evebox:
     image: jasonish/evebox:latest

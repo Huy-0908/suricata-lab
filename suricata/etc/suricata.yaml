@@ -1654,7 +1654,7 @@ flow-timeouts:
 #   memcap-policy: ignore       # The exception policy value can be "drop-flow",
 #                               # "pass-flow", "bypass", "drop-packet",
 #                               # "pass-packet", "reject" or "ignore" default is "ignore"
-#   checksum-validation: yes    # To validate the checksum of received
+#   checksum-validation: no    # To validate the checksum of received
 #                               # packet. If csum validation is specified as
 #                               # "yes", then packets with invalid csum values will not
 #                               # be processed by the engine stream/app layer.
@@ -1723,7 +1723,7 @@ flow-timeouts:
 stream:
   memcap: 64 MiB
   #memcap-policy: ignore
-  checksum-validation: yes      # reject incorrect csums
+  checksum-validation: no      # reject incorrect csums
   #midstream: false
   #midstream-policy: ignore
   inline: auto                  # auto will use inline mode in IPS mode, yes or no set it statically
