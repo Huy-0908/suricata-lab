@@ -1,3 +1,6 @@
 alert icmp any any -> $HOME_NET any (msg:"LOCAL ICMP ping to lab"; itype:8; sid:1000000; rev:1;)
 # drop icmp 192.168.60.20 any -> $HOME_NET any (msg:"LOCAL IPS test - drop ping from Kali"; itype:8; sid:1000001; rev:1;)
 drop tcp $EXTERNAL_NET any -> $HOME_NET any (msg:"LOCAL KB1 SYN port scan (>20 SYN in 5s)"; flow:stateless; flags:S,12; detection_filter:track by_src, count 20, seconds 5; classtype:attempted-recon; sid:1000010; rev:4;)
+
+# KB2: Block SQL Injection on DVWA (SID 1000100+)
+drop http any any -> any any (msg:"CUSTOM KB2 SQLi Attempt on DVWA"; flow:established,to_server; http.uri; content:"/vulnerabilities/sqli/"; pcre:"/(\x27|%27)(\s|\+|%20|%2b)*(or|union)(\s|\+|%20|%2b)+/i"; classtype:web-application-attack; sid:1000100; rev:1;)
