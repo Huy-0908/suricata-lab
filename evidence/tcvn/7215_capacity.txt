@@ -1,0 +1,1 @@
+Not measured: throughput and latency of the inline IPS were not load-tested in the lab.

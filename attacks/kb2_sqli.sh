@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # KB2 SQLi Demo Script (Run from Kali 192.168.60.20)
-# Usage: ./kb2_sqli.sh <PHPSESSID> [detect|block|evade]
+# Usage: ./attacks/kb2_sqli.sh <PHPSESSID> [detect|block|evade]
 
 set -euo pipefail
 SESSID="${1:?Usage: $0 <PHPSESSID> [detect|block|evade]}"
